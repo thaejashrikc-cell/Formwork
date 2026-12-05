@@ -1,0 +1,16 @@
+:root {
+  --bg-color: #F9F6F0; 
+  --primary-brown: #5E352A; 
+  --text-dark: #2C2621;
+  --accent-blue: #C2DAF0;
+  --border-color: #5E352A;
+}
+
+body, html, #root {
+  margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+  font-family: 'DM Sans', sans-serif; background-color: var(--bg-color); color: var(--text-dark);
+}
+
+.grid-dots { background-image: radial-gradient(#d1d1d1 1px, transparent 1px); background-size: 20px 20px; }
+.grid-lines { background-image: linear-gradient(#e5e0d8 1px, transparent 1px), linear-gradient(90deg, #e5e0d8 1px, transparent 1px); background-size: 20px 20px; }
+.grid-ruled { background-image: linear-gradient(#e5e0d8 1px, transparent 1px); background-size: 100% 30px; }
